@@ -16,7 +16,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:#ECEAE4;color:var(--ink);font-family:'Pretendard Variable',Pretendard,-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;letter-spacing:-.01em;font-weight:400;font-size:16px;line-height:1.85;word-break:keep-all}
 a{color:inherit;text-decoration:none}a:hover{color:var(--orange)}
 img{display:block;max-width:100%}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
 header .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:52px;padding-bottom:40px}
 header img{height:64px;width:auto}
 nav{display:flex;gap:24px;font-size:15px;font-weight:400;color:#333;flex-wrap:wrap;padding-bottom:4px}
@@ -80,6 +80,29 @@ nav a.on{color:#111;font-weight:500;border-bottom:1px solid #111}
  .item .d{grid-column:2}
  .tile b{font-size:17px}.tile .in{padding:14px}
 }
+
+.intro-img{display:grid;grid-template-columns:1.3fr 1fr;gap:6px;margin-bottom:44px}
+.intro-img img{width:100%;height:420px;object-fit:cover}
+.intro{max-width:900px;margin:0 auto 100px;text-align:center}
+.intro .motto{margin:0 0 18px}
+.intro .motto::before{display:none}
+.intro p{margin:0 0 .6em;color:#333;font-size:16px;line-height:1.9}
+.sec-t{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 22px;border-bottom:1px solid #2b2b2b;padding-bottom:10px}
+.sec-t h2{margin:0}
+.sec-t a{font-size:14px;color:var(--sub)}
+.works{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 20px;margin-bottom:100px}
+.work .ph{aspect-ratio:4/3;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:18px}
+.work .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.work .ph .mark{font-size:46px;font-weight:700;line-height:1;opacity:.9;letter-spacing:-.03em}
+.work .no{display:block;margin:14px 0 2px;font-size:14px;font-weight:700;color:#111}
+.work h3{margin:0;font-size:17px;font-weight:600;color:#111}
+.work p{margin:2px 0 0;font-size:14px;color:var(--sub)}
+.me{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;align-items:start;margin-bottom:110px}
+.me .pic{aspect-ratio:3/4;background:#DEDAD1;display:flex;align-items:center;justify-content:center;color:var(--light);font-size:13px}
+.me h3{margin:0 0 2px;font-size:26px;font-weight:600;color:#111}
+.me .r{margin:0 0 16px;color:var(--sub);font-size:14px}
+.me ul{margin:0;padding:0;list-style:none;font-size:15px;color:#333;line-height:1.95}
+@media (max-width:760px){.intro-img{grid-template-columns:1fr}.intro-img img{height:240px}.works{grid-template-columns:repeat(2,minmax(0,1fr))}.me{grid-template-columns:110px minmax(0,1fr);gap:20px}}
 </style>
 </head>
 <body>
@@ -92,16 +115,42 @@ nav a.on{color:#111;font-weight:500;border-bottom:1px solid #111}
 </header>
 
 <main>
-<section id="projects">
+<section>
 <div class="wrap">
+<div class="intro-img">
+<img src="images/office.jpg" alt="안덕 중산간서로의 아움건축사사무소">
+<img src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산과 안덕의 들">
+</div>
+<div class="intro">
 <p class="motto">마음을 읽어 공간으로 번역하는 건축사</p>
-<div class="grid">
-<a class="tile" href="index.html" style="background:#F39801;color:#1a1a1a"><div class="in"><span class="yr">2021–2022</span><b>함덕 광명샤인빌 경로당</b><span class="mt">조천읍 함덕리<br>경로당 · 설계·감리</span></div></a>
-<a class="tile" href="index.html" style="background:#2B2B2B;color:#fff"><div class="in"><span class="yr">2023–2024</span><b>제주시 노인복지회관</b><span class="mt">제주시<br>노유자시설 증축·리모델링 · 설계·감리</span></div></a>
-<a class="tile" href="index.html" style="background:#898989;color:#fff"><div class="in"><span class="yr">2023</span><b>상모리 단독주택</b><span class="mt">대정읍 상모리<br>단독주택 · 설계</span></div></a>
-<a class="tile" href="index.html" style="background:#B6B6B6;color:#1a1a1a"><div class="in"><span class="yr">2022</span><b>금등리 주택 Casa del mare</b><span class="mt">한경면 금등리<br>단독주택 · 설계</span></div></a>
-<a class="tile" href="index.html" style="background:#D9C7A7;color:#1a1a1a"><div class="in"><span class="yr">2023–2024</span><b>하예동 근생 및 다가구</b><span class="mt">서귀포 하예동<br>근린생활시설·다가구 · 설계·감리</span></div></a>
-<a class="tile" href="contact.html"><img src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산"><div class="in on-photo"><span class="yr">아움에서</span><b>안덕, 산방산</b><span class="mt">사무소에서 바라본 풍경</span></div></a>
+<p>아움(Aum)은 건축을 뜻하는 Architect의 'A'와 장소를 뜻하는 라틴어 'um'을 합친 이름이자, '연꽃 속의 보석'이라는 뜻의 〈옴마니반메훔〉의 첫 소리 〈옴〉이다.<br>보석은 자비를, 연꽃은 지혜를 가리킨다. 자비는 그곳에 살 사람의 마음이고, 지혜는 그 마음을 공간으로 만드는 기술이다.</p>
+<p><b>마음과 기술이 하나가 될 때, 공간은 살아난다.</b> 아움은 제주 서귀포 안덕에서 마을과 땅을 읽고, 사람이 오래 모이는 공간을 짓는다.</p>
+</div>
+
+<div class="sec-t"><h2>작업</h2><span style="font-size:14px;color:var(--sub)">복지·공동체 / 주거 / 근린생활</span></div>
+<div class="works">
+<article class="work"><div class="ph" style="background:#D9C7A7;color:#1a1a1a"><span class="mark">하예</span></div><span class="no">05</span><h3>하예동 근생 및 다가구</h3><p>서귀포 하예동 · 2023–2024</p></article>
+<article class="work"><div class="ph" style="background:#2B2B2B;color:#fff"><span class="mark">복지</span></div><span class="no">04</span><h3>제주시 노인복지회관 시설 개선</h3><p>제주시 · 노유자시설 · 2023–2024</p></article>
+<article class="work"><div class="ph" style="background:#898989;color:#fff"><span class="mark">상모</span></div><span class="no">03</span><h3>상모리 단독주택</h3><p>대정읍 상모리 · 2023</p></article>
+<article class="work"><div class="ph" style="background:#B6B6B6;color:#1a1a1a"><span class="mark">금등</span></div><span class="no">02</span><h3>금등리 주택 Casa del mare</h3><p>한경면 금등리 · 2022</p></article>
+<article class="work"><div class="ph" style="background:#F39801;color:#1a1a1a"><span class="mark">함덕</span></div><span class="no">01</span><h3>함덕 광명샤인빌 경로당</h3><p>조천읍 함덕리 · 2021–2022</p></article>
+<article class="work"><div class="ph"><img src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산"></div><span class="no">—</span><h3>안덕, 아움에서</h3><p>사무소에서 바라본 산방산</p></article>
+</div>
+
+<div class="sec-t"><h2>대표 건축사</h2><a href="about.html">소개 더 보기 →</a></div>
+<div class="me">
+<div class="pic">대표 사진</div>
+<div>
+<h3>최경록</h3>
+<p class="r">대표 · 건축사 · 제주특별자치도 제4기 공공건축가</p>
+<ul>
+<li>밀라노 공과대학교 건축공학과 학사, 건축학과 석사</li>
+<li>2021년 제주 서귀포 안덕에 아움건축사사무소 개소</li>
+<li>녹색건축인증전문가 · 한옥전문인력 · 목조건축전문과정(WBI, WBO) 수료</li>
+<li>서귀포건축문화연구회 위원 · 제주도건축사회 건축연구위원</li>
+<li>대한건축사협회 한옥건축설계교육 튜터 · 대한건축사협회신문 「지역답사수첩」 필진</li>
+</ul>
+</div>
 </div>
 </div>
 </section>
