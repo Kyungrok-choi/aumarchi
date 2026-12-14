@@ -24,10 +24,14 @@ img{display:block;max-width:100%}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--orange);margin-right:10px;vertical-align:1px}
 
 /* 머리 */
-header{position:sticky;top:0;z-index:10;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--ink)}
+header{position:fixed;top:0;left:0;right:0;z-index:10;transition:background .3s,border-color .3s;border-bottom:1px solid transparent;color:var(--ink)}
+header.solid{background:rgba(251,250,247,.95);backdrop-filter:blur(6px);border-bottom-color:var(--ink);color:var(--ink)}
+.hero{position:relative;height:100vh;min-height:560px}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero .cap{position:absolute;right:32px;bottom:24px;color:rgba(255,255,255,.85);margin:0;text-shadow:0 1px 4px rgba(0,0,0,.4)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
 header img{height:42px;width:auto}
-nav{display:flex;gap:28px;font-size:14px;font-weight:500;flex-wrap:wrap}
+nav{display:flex;gap:28px;font-size:14px;font-weight:500;flex-wrap:wrap;letter-spacing:.04em}
 .strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
 
 /* 첫 화면 */
@@ -105,7 +109,7 @@ footer img{height:30px;width:auto}
  .works li{grid-template-columns:48px minmax(0,1fr)}
  .works p,.works .cat{grid-column:2;text-align:left}
  section{padding:64px 0}
- .hero-img{height:auto;aspect-ratio:4/3}
+ .hero{height:70vh}
  .headline h1{font-size:28px}
  .headline{padding-top:36px;padding-bottom:64px}
 }
@@ -115,20 +119,20 @@ footer img{height:30px;width:auto}
 
 <header>
 <div class="wrap">
-<a href="#top" aria-label="아움건축사사무소 처음으로"><img src="images/aum-logo.png" alt="Aum Architects 아움건축사사무소"></a>
+<a href="#top" aria-label="아움건축사사무소 처음으로"><img class="dark-logo" src="images/aum-logo.png" alt="Aum Architects 아움건축사사무소"></a>
 <nav aria-label="주 메뉴"><a href="#about">소개</a><a href="#works">작업</a><a href="#activity">활동</a><a href="#writing">글</a><a href="#contact">연락</a></nav>
 </div>
 </header>
 
 <main id="top">
+<div class="hero">
+<img src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산과 안덕의 들">
+<p class="cap">사무소에서 바라본 산방산과 안덕의 들</p>
+</div>
+
 <div class="wrap strip kicker">
 <span>아움건축사사무소 · 제주 서귀포 안덕</span>
 <span>건축설계 / 감리 / 공공건축 / 한옥 및 목조 설계</span>
-</div>
-
-<div class="wrap" style="padding-top:24px">
-<img class="hero-img" src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산과 안덕의 들">
-<p class="cap">사무소에서 바라본 산방산과 안덕의 들</p>
 </div>
 
 <div class="wrap headline">
@@ -243,5 +247,8 @@ footer img{height:30px;width:auto}
 <span>© 아움건축사사무소 · www.aumarchi.com · <a href="https://blog.naver.com/aumarchitects">네이버 블로그</a></span>
 </div>
 </footer>
+<script>
+(function(){var h=document.querySelector('header');function f(){h.classList.toggle('solid',window.scrollY>window.innerHeight*0.8)}window.addEventListener('scroll',f,{passive:true});f()})();
+</script>
 </body>
 </html>
