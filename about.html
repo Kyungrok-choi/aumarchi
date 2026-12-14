@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개 | Aum Architects 아움건축사사무소</title>
+<meta name="description" content="제주 서귀포 안덕의 아움건축사사무소 — 건축설계, 감리, 공공건축, 한옥 및 목조 설계.">
+<meta property="og:title" content="Aum Architects 아움건축사사무소">
+<meta property="og:description" content="제주의 마을과 땅을 읽고, 사람이 모이는 공간을 짓습니다.">
+<meta property="og:image" content="images/office.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&display=swap">
+<style>
+:root{--ink:#333;--sub:#7A7A7A;--light:#A8A8A8;--line:#E6E6E6;--tile:#EFEFED;--orange:#F39801}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-weight:300;font-size:15px;line-height:1.85;word-break:keep-all}
+a{color:inherit;text-decoration:none}a:hover{color:var(--orange)}
+img{display:block;max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:52px;padding-bottom:40px}
+header img{height:64px;width:auto}
+nav{display:flex;gap:24px;font-size:15px;font-weight:400;color:#555;flex-wrap:wrap;padding-bottom:4px}
+section{padding:0 0 110px}
+h2{margin:0 0 22px;font-size:15px;font-weight:500;color:#444}
+.lead{margin:0 0 48px;color:#555}
+.lead b{font-weight:500;color:#333}
+
+/* 작업 격자 */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tile{position:relative;aspect-ratio:1/1;background:var(--tile);overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.tile .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--light);font-size:13px}
+.tile .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background:rgba(255,255,255,.88);opacity:0;transition:opacity .3s;color:#333}
+.tile:hover .cap,.tile:focus .cap{opacity:1}
+.tile .cap b{font-weight:500;font-size:15px}
+.tile .cap span{font-size:13px;color:var(--sub)}
+
+/* 사람 */
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:8px}
+.person .pic{aspect-ratio:3/2;background:var(--tile);display:flex;align-items:center;justify-content:center;color:var(--light);font-size:13px;overflow:hidden}
+.person .pic img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.person .name{margin:18px 0 2px;font-size:14px;color:#333}
+.person .name b{font-weight:500}
+.person .name span{color:var(--light);margin-left:6px}
+.person .role{margin:0 0 14px;font-size:14px;color:#555}
+.person .role b{font-weight:500;margin-right:14px}
+.person p.bio{margin:0;color:#666;font-size:14px}
+.values{margin:0;padding:0;list-style:none;color:#555;font-size:14px}
+.values li{padding:9px 0;border-bottom:1px solid var(--line)}
+.values li span{color:var(--orange);margin-right:12px;font-weight:400}
+
+/* 목록 */
+.list{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.2fr);gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+.item .y{color:var(--light)}
+.item .t{color:#333;font-weight:400}
+.item .d{color:var(--sub)}
+
+/* 연락 */
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.contact img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.contact dl{margin:0;font-size:14px;color:#555}
+.contact dt{color:var(--light);font-size:13px;margin-top:14px}
+.contact dd{margin:0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:28px;padding-bottom:56px;border-top:1px solid var(--line);font-size:12px;color:var(--light)}
+
+nav a.on{color:#111;font-weight:500;border-bottom:1px solid #111}
+@media (max-width:760px){
+ header img{height:48px}
+ header .wrap{padding-top:28px;padding-bottom:28px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .people,.contact{grid-template-columns:1fr}
+ .item{grid-template-columns:70px minmax(0,1fr)}
+ .item .d{grid-column:2}
+ .tile .cap{opacity:1;background:linear-gradient(0deg,rgba(255,255,255,.92) 0%,rgba(255,255,255,0) 70%)}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a href="index.html" aria-label="아움건축사사무소 처음으로"><img src="images/aum-logo.png" alt="Aum Architects 아움건축사사무소"></a>
+<nav aria-label="주 메뉴"><a href="index.html">작업</a><a href="about.html" class="on" aria-current="page">소개</a><a href="activity.html">활동</a><a href="writing.html">글</a><a href="contact.html">연락</a></nav>
+</div>
+</header>
+
+<main>
+<section id="people">
+<div class="wrap">
+<h2>Aum Architects</h2>
+<p class="lead"><b>아움(Aum)</b>은 건축을 뜻하는 Architect의 'A'와 장소를 나타내는 라틴어 접미사 'um'을 합친 이름이다. 또한 〈옴마니반메훔〉의 첫 글자 〈옴〉의 영어식 표기로, 세상을 깨우는 소리이기도 하다. 아움은 제주의 마을과 땅을 먼저 읽고, 그곳에 사는 사람이 오래 모일 수 있는 공간을 짓고자 한다. 경로당과 노인복지회관처럼 마을이 함께 쓰는 건축, 한옥과 목조, 그리고 마을과 땅을 기록하는 일에 관심을 두고 있다.</p>
+
+<div class="people">
+<div class="person">
+<div class="pic">대표 사진</div>
+<p class="name"><b>최경록</b><span>Choi Kyungrok | 건축사</span></p>
+<p class="role"><b>대표</b>제주특별자치도 제4기 공공건축가</p>
+<p class="bio">최경록은 이탈리아 밀라노 공과대학교에서 건축공학(학사)과 건축학(석사)을 공부했다. 2021년 제주 서귀포 안덕에 아움건축사사무소를 열었다. 녹색건축인증전문가이자 한옥전문인력이며, 캐나다우드 목조건축전문과정(WBI, WBO)을 수료했다. 서귀포건축문화연구회 위원, 제주도건축사회 건축연구위원으로 활동하고 있으며, 대한건축사협회 한옥건축설계교육 튜터와 대한건축사협회신문 필진을 맡고 있다.</p>
+</div>
+<div class="person">
+<p class="name" style="margin-top:0"><b>아움이 되고자 하는 회사</b></p>
+<ul class="values">
+<li><span>01</span>사람이 우선인 회사</li>
+<li><span>02</span>신뢰를 주는 회사</li>
+<li><span>03</span>날마다 발전하는 회사</li>
+<li><span>04</span>더불어 성장하는 회사</li>
+<li><span>05</span>나눔을 실천하는 회사</li>
+</ul>
+<p class="bio" style="margin-top:22px">신뢰를 짓는 건축으로 아움은 최상의 인연이 되고자 한다.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>© Aum Architects 아움건축사사무소</span>
+<a href="https://blog.naver.com/aumarchitects">네이버 블로그</a>
+</div>
+</footer>
+</body>
+</html>

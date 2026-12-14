@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>활동 | Aum Architects 아움건축사사무소</title>
+<meta name="description" content="제주 서귀포 안덕의 아움건축사사무소 — 건축설계, 감리, 공공건축, 한옥 및 목조 설계.">
+<meta property="og:title" content="Aum Architects 아움건축사사무소">
+<meta property="og:description" content="제주의 마을과 땅을 읽고, 사람이 모이는 공간을 짓습니다.">
+<meta property="og:image" content="images/office.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&display=swap">
+<style>
+:root{--ink:#333;--sub:#7A7A7A;--light:#A8A8A8;--line:#E6E6E6;--tile:#EFEFED;--orange:#F39801}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-weight:300;font-size:15px;line-height:1.85;word-break:keep-all}
+a{color:inherit;text-decoration:none}a:hover{color:var(--orange)}
+img{display:block;max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+header .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;padding-top:52px;padding-bottom:40px}
+header img{height:64px;width:auto}
+nav{display:flex;gap:24px;font-size:15px;font-weight:400;color:#555;flex-wrap:wrap;padding-bottom:4px}
+section{padding:0 0 110px}
+h2{margin:0 0 22px;font-size:15px;font-weight:500;color:#444}
+.lead{margin:0 0 48px;color:#555}
+.lead b{font-weight:500;color:#333}
+
+/* 작업 격자 */
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tile{position:relative;aspect-ratio:1/1;background:var(--tile);overflow:hidden}
+.tile img{width:100%;height:100%;object-fit:cover;transition:opacity .3s}
+.tile .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--light);font-size:13px}
+.tile .cap{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background:rgba(255,255,255,.88);opacity:0;transition:opacity .3s;color:#333}
+.tile:hover .cap,.tile:focus .cap{opacity:1}
+.tile .cap b{font-weight:500;font-size:15px}
+.tile .cap span{font-size:13px;color:var(--sub)}
+
+/* 사람 */
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;margin-top:8px}
+.person .pic{aspect-ratio:3/2;background:var(--tile);display:flex;align-items:center;justify-content:center;color:var(--light);font-size:13px;overflow:hidden}
+.person .pic img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.person .name{margin:18px 0 2px;font-size:14px;color:#333}
+.person .name b{font-weight:500}
+.person .name span{color:var(--light);margin-left:6px}
+.person .role{margin:0 0 14px;font-size:14px;color:#555}
+.person .role b{font-weight:500;margin-right:14px}
+.person p.bio{margin:0;color:#666;font-size:14px}
+.values{margin:0;padding:0;list-style:none;color:#555;font-size:14px}
+.values li{padding:9px 0;border-bottom:1px solid var(--line)}
+.values li span{color:var(--orange);margin-right:12px;font-weight:400}
+
+/* 목록 */
+.list{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1.2fr);gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+.item .y{color:var(--light)}
+.item .t{color:#333;font-weight:400}
+.item .d{color:var(--sub)}
+
+/* 연락 */
+.contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
+.contact img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.contact dl{margin:0;font-size:14px;color:#555}
+.contact dt{color:var(--light);font-size:13px;margin-top:14px}
+.contact dd{margin:0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:28px;padding-bottom:56px;border-top:1px solid var(--line);font-size:12px;color:var(--light)}
+
+nav a.on{color:#111;font-weight:500;border-bottom:1px solid #111}
+@media (max-width:760px){
+ header img{height:48px}
+ header .wrap{padding-top:28px;padding-bottom:28px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .people,.contact{grid-template-columns:1fr}
+ .item{grid-template-columns:70px minmax(0,1fr)}
+ .item .d{grid-column:2}
+ .tile .cap{opacity:1;background:linear-gradient(0deg,rgba(255,255,255,.92) 0%,rgba(255,255,255,0) 70%)}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap">
+<a href="index.html" aria-label="아움건축사사무소 처음으로"><img src="images/aum-logo.png" alt="Aum Architects 아움건축사사무소"></a>
+<nav aria-label="주 메뉴"><a href="index.html">작업</a><a href="about.html">소개</a><a href="activity.html" class="on" aria-current="page">활동</a><a href="writing.html">글</a><a href="contact.html">연락</a></nav>
+</div>
+</header>
+
+<main>
+<section id="activity">
+<div class="wrap">
+<h2>활동</h2>
+<div class="list">
+<div class="item"><span class="y">2026</span><span class="t">제주특별자치도 제4기 공공건축가</span><span class="d">녹색건축분과 · 「제주형 녹색건축 실행모델 구축안」 발표</span></div>
+<div class="item"><span class="y">2026</span><span class="t">서귀포건축문화연구회 위원</span><span class="d">서귀포 도시건축 시민백서 · 삼달2리 복지회관과 안길 자산조사</span></div>
+<div class="item"><span class="y">2026</span><span class="t">대한건축사협회 한옥건축설계교육 튜터</span><span class="d">2025년 수강, 2026년 튜터</span></div>
+<div class="item"><span class="y">2026</span><span class="t">한국건축역사학회 추계학술발표대회</span><span class="d">기획연구세션 「한옥은 과연 유산인가?」 — 건축사에게 한옥설계를 가르친다는 것</span></div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<span>© Aum Architects 아움건축사사무소</span>
+<a href="https://blog.naver.com/aumarchitects">네이버 블로그</a>
+</div>
+</footer>
+</body>
+</html>
