@@ -10,230 +10,194 @@
 <meta property="og:image" content="images/sanbang.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap">
 <style>
-:root{--ink:#141414;--paper:#FBFAF7;--orange:#F39801;--gray:#898989;--light:#B6B6B6;--muted:#6A6A66;--rule:#D9D6CF}
+:root{--bg:#111111;--card:#1B1B1B;--line:#2C2C2C;--text:#F2F1EE;--sub:#A9A8A3;--orange:#F39801}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:'Noto Sans KR',sans-serif;font-size:16px;line-height:1.8;word-break:keep-all}
-a{color:inherit;text-decoration:none}a:hover{color:#B86F00}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Sans KR',sans-serif;font-size:16px;line-height:1.75;word-break:keep-all}
+a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
-.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
-.serif{font-family:'Noto Serif KR',serif}
-.kicker{font-size:12px;letter-spacing:.18em;color:var(--muted);font-weight:500}
-.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--orange);margin-right:10px;vertical-align:1px}
-
-/* 머리 */
-header{position:fixed;top:0;left:0;right:0;z-index:10;transition:background .3s,border-color .3s;border-bottom:1px solid transparent;color:var(--ink)}
-header.solid{background:rgba(251,250,247,.95);backdrop-filter:blur(6px);border-bottom-color:var(--ink);color:var(--ink)}
-.hero{position:relative;height:100vh;min-height:560px}
-.hero img{width:100%;height:100%;object-fit:cover}
-.hero .cap{position:absolute;right:32px;bottom:24px;color:rgba(255,255,255,.85);margin:0;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+header{position:fixed;top:0;left:0;right:0;z-index:20;transition:background .3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(17,17,17,.92);backdrop-filter:blur(8px);border-bottom-color:var(--line)}
 header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
-header img{height:42px;width:auto}
-nav{display:flex;gap:28px;font-size:14px;font-weight:500;flex-wrap:wrap;letter-spacing:.04em}
-.strip{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
-
-/* 첫 화면 */
-.hero-img{width:100%;height:min(72vh,720px);object-fit:cover}
-.cap{font-size:13px;color:var(--muted);margin:10px 0 0}
-.headline{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding-top:56px;padding-bottom:96px;border-bottom:1px solid var(--ink)}
-.headline h1{grid-column:1/span 9;margin:0;font-family:'Noto Serif KR',serif;font-weight:700;font-size:clamp(34px,5vw,64px);line-height:1.28;letter-spacing:-.02em}
-.headline .sub{grid-column:10/span 3;align-self:end;margin:0;font-family:'Noto Serif KR',serif;font-size:17px;color:#3A3A37}
-
-/* 공통 꼭지 머리 */
-section{padding:96px 0;border-bottom:1px solid var(--ink)}
-.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:48px;flex-wrap:wrap}
-.sec-head h2{margin:0;font-family:'Noto Serif KR',serif;font-size:clamp(28px,3.4vw,42px);font-weight:700;letter-spacing:-.01em}
-.num{font-family:'Noto Serif KR',serif;color:var(--orange);font-weight:700}
-
-/* 에세이 */
-.essay{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
-.essay .body{grid-column:1/span 8;font-family:'Noto Serif KR',serif;font-size:18px;line-height:1.95;column-count:2;column-gap:40px}
-.essay .body p{margin:0 0 1em}
-.essay .body p:first-child::first-letter{float:left;font-size:64px;line-height:1;margin:6px 10px 0 0;color:var(--orange);font-weight:700}
-.essay aside{grid-column:10/span 3;border-top:3px solid var(--ink);padding-top:16px}
-.essay aside ol{margin:0;padding:0;list-style:none;counter-reset:v}
-.essay aside li{counter-increment:v;padding:10px 0;border-bottom:1px solid var(--rule);font-size:15px}
-.essay aside li::before{content:counter(v,decimal-leading-zero);color:var(--orange);font-weight:700;margin-right:12px;font-family:'Noto Serif KR',serif}
-
-/* 대표 */
-.person{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;margin-top:96px;padding-top:48px;border-top:1px solid var(--rule)}
-.person .who{grid-column:1/span 4}
-.person .who h3{margin:8px 0 12px;font-family:'Noto Serif KR',serif;font-size:36px}
-.person .who p{margin:0;color:#3A3A37}
-.person ul{grid-column:6/span 7;margin:0;padding:0;list-style:none;columns:2;column-gap:32px;font-size:15px}
-.person li{padding:9px 0;border-bottom:1px solid var(--rule);break-inside:avoid}
-
-/* 작업 목록 */
-.works{list-style:none;margin:0;padding:0}
-.works li{display:grid;grid-template-columns:80px minmax(0,1fr) minmax(0,1.3fr) 140px;gap:24px;align-items:baseline;padding:26px 0;border-top:1px solid var(--rule)}
-.works li:last-child{border-bottom:1px solid var(--rule)}
-.works .num{font-size:22px}
-.works h3{margin:0;font-family:'Noto Serif KR',serif;font-size:24px;font-weight:600}
-.works p{margin:0;color:#4A4A46;font-size:15px}
-.works .cat{font-size:13px;color:var(--muted);text-align:right}
-.note{margin:32px 0 0;font-size:14px;color:var(--muted)}
-
-/* 활동 */
-.acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0 48px}
-.acts div{padding:22px 0;border-top:1px solid var(--rule)}
-.acts .y{font-size:13px;color:var(--orange);font-weight:700}
-.acts h3{margin:4px 0 6px;font-family:'Noto Serif KR',serif;font-size:20px;font-weight:600}
-.acts p{margin:0;font-size:15px;color:#4A4A46}
-
-/* 글 = 목차 */
-.toc{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
-.toc .intro{grid-column:1/span 4;font-family:'Noto Serif KR',serif;font-size:18px;color:#3A3A37;margin:0}
-.toc ol{grid-column:6/span 7;margin:0;padding:0;list-style:none}
-.toc li{display:flex;align-items:baseline;gap:16px;padding:18px 0;border-top:1px solid var(--rule)}
-.toc li:last-child{border-bottom:1px solid var(--rule)}
-.toc .t{font-family:'Noto Serif KR',serif;font-size:24px;font-weight:600}
-.toc .lead{flex:1;border-bottom:1px dotted var(--light);transform:translateY(-6px)}
-.toc .s{font-size:13px;color:var(--muted);white-space:nowrap}
-
-/* 연락 */
-.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
-.contact figure{grid-column:1/span 7;margin:0}
-.contact figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.contact .info{grid-column:9/span 4;font-size:15px}
-.contact .info div{padding:16px 0;border-top:1px solid var(--rule)}
-.contact .info b{display:block;font-size:12px;letter-spacing:.12em;color:var(--muted);font-weight:500;margin-bottom:4px}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:40px;padding-bottom:48px;font-size:13px;color:var(--muted)}
-footer img{height:30px;width:auto}
-
+header img{height:38px;width:auto}
+nav{display:flex;gap:26px;font-size:14px;font-weight:500;flex-wrap:wrap}
+nav a{opacity:.85}nav a:hover{opacity:1;color:var(--orange)}
+.hero{position:relative;height:100vh;min-height:600px;overflow:hidden}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.slide.on{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.25) 55%,rgba(0,0,0,.1) 100%)}
+.hero .copy{position:absolute;z-index:2;left:0;right:0;top:50%;transform:translateY(-42%)}
+.hero h1{margin:0;font-size:clamp(30px,4.6vw,58px);font-weight:700;line-height:1.28;letter-spacing:-.02em;text-shadow:0 2px 16px rgba(0,0,0,.3)}
+.tags{margin:18px 0 0;font-size:clamp(17px,1.8vw,22px);font-weight:500;color:#fff}
+.tags span{color:var(--orange)}
+.btns{display:flex;gap:10px;margin:30px 0 26px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-size:15px;font-weight:500;background:#fff;color:#111;border:1px solid #fff}
+.btn.ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn:hover{background:var(--orange);color:#111;border-color:var(--orange)}
+.hero .desc{margin:0;color:#E3E2DE;font-size:16px}
+.counter{position:absolute;z-index:2;right:32px;bottom:26px;font-size:13px;color:#E3E2DE;letter-spacing:.08em}
+.arrow{position:absolute;z-index:2;top:50%;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.25);color:#fff;font-size:20px;cursor:pointer}
+.arrow.l{left:20px}.arrow.r{right:20px}
+section{padding:110px 0}
+.head{text-align:center;margin-bottom:56px}
+.head h2{margin:0;font-size:clamp(24px,2.6vw,32px);font-weight:700}
+.head p{margin:12px auto 0;max-width:640px;color:var(--sub)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:30px 28px}
+.card .n{font-size:14px;color:var(--orange);font-weight:700}
+.card h3{margin:14px 0 10px;font-size:20px}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.work .ph{aspect-ratio:4/3;background:#222;display:flex;align-items:center;justify-content:center;color:#5E5D59;font-size:13px}
+.work .ph img{width:100%;height:100%;object-fit:cover}
+.work .tx{padding:20px 22px 24px}
+.work h3{margin:0;font-size:19px}
+.work .y{margin:2px 0 8px;font-size:14px;color:var(--sub)}
+.work .k{margin:0;font-size:14px;color:#D4D3CF}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:110px minmax(0,1fr) minmax(0,1.2fr);gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .y{color:var(--orange);font-size:14px;font-weight:700}
+.row h3{margin:0;font-size:18px;font-weight:500}
+.row p{margin:0;color:var(--sub);font-size:15px}
+.about{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px}
+.about .l{grid-column:1/span 6}.about .r{grid-column:8/span 5}
+.about p{color:#D4D3CF;margin:0 0 1em}
+.about h3{margin:0 0 6px;font-size:28px}
+.about ul{margin:16px 0 0;padding:0;list-style:none;font-size:15px;color:#D4D3CF}
+.about li{padding:8px 0;border-bottom:1px solid var(--line)}
+.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.values span{font-size:13px;border:1px solid var(--line);border-radius:20px;padding:4px 12px;color:#D4D3CF}
+.contact{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:start}
+.contact .ph{grid-column:1/span 6;border-radius:12px;overflow:hidden}
+.contact .ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.contact .info{grid-column:8/span 5}
+.contact .info div{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
+.contact .info b{display:block;font-size:12px;color:var(--sub);font-weight:500;margin-bottom:2px}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-top:30px;padding-bottom:40px;font-size:13px;color:var(--sub)}
+footer img{height:28px;width:auto}
 @media (max-width:860px){
- .headline h1,.headline .sub,.essay .body,.essay aside,.person .who,.person ul,.toc .intro,.toc ol,.contact figure,.contact .info{grid-column:1/-1}
- .essay .body{column-count:1}
- .person ul{columns:1}
- .works li{grid-template-columns:48px minmax(0,1fr)}
- .works p,.works .cat{grid-column:2;text-align:left}
- section{padding:64px 0}
- .hero{height:70vh}
- .headline h1{font-size:28px}
- .headline{padding-top:36px;padding-bottom:64px}
+ section{padding:72px 0}
+ .row{grid-template-columns:1fr;gap:4px}
+ .about .l,.about .r,.contact .ph,.contact .info{grid-column:1/-1}
+ .arrow{display:none}
 }
 </style>
 </head>
 <body>
 
-<header>
+<header id="hd">
 <div class="wrap">
-<a href="#top" aria-label="아움건축사사무소 처음으로"><img class="dark-logo" src="images/aum-logo.png" alt="Aum Architects 아움건축사사무소"></a>
+<a href="#top" aria-label="아움건축사사무소 처음으로"><img src="images/aum-logo-dark.png" alt="Aum Architects 아움건축사사무소"></a>
 <nav aria-label="주 메뉴"><a href="#about">소개</a><a href="#works">작업</a><a href="#activity">활동</a><a href="#writing">글</a><a href="#contact">연락</a></nav>
 </div>
 </header>
 
 <main id="top">
 <div class="hero">
-<img src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산과 안덕의 들">
-<p class="cap">사무소에서 바라본 산방산과 안덕의 들</p>
-</div>
-
-<div class="wrap strip kicker">
-<span>아움건축사사무소 · 제주 서귀포 안덕</span>
-<span>건축설계 / 감리 / 공공건축 / 한옥 및 목조 설계</span>
-</div>
-
-<div class="wrap headline">
+<div class="slide on"><img src="images/sanbang.jpg" alt="아움 사무소에서 바라본 산방산과 안덕의 들"></div>
+<div class="slide"><img src="images/office.jpg" alt="안덕 중산간서로의 아움건축사사무소"></div>
+<div class="copy wrap">
 <h1>제주의 마을과 땅을 읽고,<br>사람이 모이는 공간을 짓습니다.</h1>
-<p class="sub">신뢰를 짓는 건축으로<br>아움은 최상의 인연이 되겠습니다.</p>
+<p class="tags">복지·공동체 <span>·</span> 한옥·목조 <span>·</span> 공공건축</p>
+<div class="btns"><a class="btn" href="#works">작업 보기</a><a class="btn ghost" href="#contact">설계 상담</a></div>
+<p class="desc">신뢰를 짓는 건축으로<br>아움은 최상의 인연이 되겠습니다.</p>
+</div>
+<button class="arrow l" type="button" aria-label="이전 사진" onclick="go(-1)">‹</button>
+<button class="arrow r" type="button" aria-label="다음 사진" onclick="go(1)">›</button>
+<div class="counter" id="cnt">01 / 02</div>
 </div>
 
-<section id="about">
+<section>
 <div class="wrap">
-<div class="sec-head"><h2><span class="dot"></span>아움이라는 이름</h2><span class="kicker">소개</span></div>
-<div class="essay">
-<div class="body">
-<p>아움(Aum)은 건축을 뜻하는 Architect의 'A'와 장소를 나타내는 라틴어 중성형 접미사 'um'을 합친 말입니다.</p>
-<p>또한 〈옴마니반메훔〉의 첫 글자 〈옴〉의 영어식 표기이기도 합니다. 'Aum'은 세상을 깨우는 소리입니다. 종교적 색채를 떠나, 우주에 충만한 지혜와 자비가 지상의 모든 존재에게 그대로 실현되기를 바라는 마음을 담았습니다.</p>
-<p>아움이 하는 건축에도 그런 넉넉한 마음과 좋은 마음이 함께하기를 바랍니다. 그래서 우리가 하는 작업으로 모두에게 좋은 영향이 퍼지기를 기원합니다.</p>
+<div class="head"><h2>아움이 건축을 대하는 세 가지 방식</h2><p>마을과 땅을 먼저 읽고, 그곳에 사는 사람이 오래 모일 수 있는 공간을 만듭니다.</p></div>
+<div class="cards">
+<div class="card"><span class="n">01</span><h3>사람이 모이는 공간</h3><p>경로당, 노인복지회관, 마을회관처럼 어르신과 마을이 함께 쓰는 공간을 설계하고 감리합니다.</p></div>
+<div class="card"><span class="n">02</span><h3>한옥과 목조</h3><p>한옥전문인력, 목조건축전문과정(WBI·WBO) 수료. 대한건축사협회 한옥건축설계교육 튜터로 참여합니다.</p></div>
+<div class="card"><span class="n">03</span><h3>마을과 땅 읽기</h3><p>서귀포 시민백서 자산조사, 공공건축가 활동, 지역답사 연재로 제주의 마을과 땅을 기록합니다.</p></div>
 </div>
-<aside>
-<p class="kicker" style="margin:0 0 6px">아움이 되고자 하는 회사</p>
-<ol>
-<li>사람이 우선인 회사</li>
-<li>신뢰를 주는 회사</li>
-<li>날마다 발전하는 회사</li>
-<li>더불어 성장하는 회사</li>
-<li>나눔을 실천하는 회사</li>
-</ol>
-</aside>
 </div>
+</section>
 
-<div class="person">
-<div class="who">
-<p class="kicker">대표 건축사</p>
-<h3>최경록</h3>
-<p>밀라노에서 건축을 공부했고, 2021년부터 서귀포 안덕에서 아움건축사사무소를 운영하고 있습니다.</p>
+<section id="works" style="padding-top:0">
+<div class="wrap">
+<div class="head"><h2>작업</h2></div>
+<div class="works">
+<article class="work"><div class="ph">사진 준비 중</div><div class="tx"><h3>함덕 광명샤인빌 경로당</h3><p class="y">2021~2022</p><p class="k">조천읍 함덕리 · 경로당 | 설계·감리</p></div></article>
+<article class="work"><div class="ph">사진 준비 중</div><div class="tx"><h3>제주시 노인복지회관 시설 개선</h3><p class="y">2023~2024</p><p class="k">제주시 · 노유자시설 증축·리모델링 | 설계·감리</p></div></article>
+<article class="work"><div class="ph">사진 준비 중</div><div class="tx"><h3>하원마을회관 재건축</h3><p class="y">[연도]</p><p class="k">서귀포 하원동 · 마을회관 | 설계</p></div></article>
+<article class="work"><div class="ph">사진 준비 중</div><div class="tx"><h3>상모리 단독주택</h3><p class="y">2023</p><p class="k">대정읍 상모리 · 단독주택 | 설계</p></div></article>
+<article class="work"><div class="ph">사진 준비 중</div><div class="tx"><h3>금등리 주택 Casa del mare</h3><p class="y">2022</p><p class="k">한경면 금등리 · 단독주택 | 설계</p></div></article>
+<article class="work"><div class="ph">사진 준비 중</div><div class="tx"><h3>하예동 근생 및 다가구</h3><p class="y">2023~2024</p><p class="k">서귀포 하예동 · 근린생활시설·다가구 | 설계·감리</p></div></article>
 </div>
+</div>
+</section>
+
+<section id="activity" style="padding-top:0">
+<div class="wrap">
+<div class="head"><h2>공공 · 연구 활동</h2><p>설계 밖에서도 마을과 건축을 공부합니다.</p></div>
+<div class="list">
+<div class="row"><span class="y">2026 –</span><h3>제주특별자치도 제4기 공공건축가</h3><p>녹색건축분과. 「제주형 녹색건축 실행모델 구축안」 분과 대표 발표.</p></div>
+<div class="row"><span class="y">2026</span><h3>서귀포건축문화연구회 위원</h3><p>서귀포 도시건축 시민백서 자산조사. 삼달2리 복지회관과 안길 조사.</p></div>
+<div class="row"><span class="y">2026</span><h3>한옥건축설계교육 튜터</h3><p>대한건축사협회 한옥건축설계교육. 2025년 수강 후 2026년 튜터로 참여.</p></div>
+<div class="row"><span class="y">2026</span><h3>한국건축역사학회 추계학술발표대회 발표</h3><p>기획연구세션 「한옥은 과연 유산인가?」 — 건축사에게 한옥설계를 가르친다는 것.</p></div>
+</div>
+</div>
+</section>
+
+<section id="writing" style="padding-top:0">
+<div class="wrap">
+<div class="head"><h2>지역답사수첩</h2><p>대한건축사협회신문 연재. 제주의 땅과 돌, 바람과 지붕, 길을 걸으며 쓴 기록입니다.</p></div>
+<div class="list">
+<div class="row"><span class="y">1회</span><h3>송악산, 층의 결</h3><p>게재</p></div>
+<div class="row"><span class="y">2회</span><h3>돌담, 시간과 바람 사이</h3><p>게재 예정</p></div>
+<div class="row"><span class="y">3회</span><h3>바람과 지붕</h3><p>준비 중</p></div>
+<div class="row"><span class="y">4회</span><h3>길</h3><p>준비 중</p></div>
+</div>
+</div>
+</section>
+
+<section id="about" style="padding-top:0">
+<div class="wrap">
+<div class="head"><h2>소개</h2></div>
+<div class="about">
+<div class="l">
+<p>아움(Aum)은 건축을 뜻하는 Architect의 'A'와 장소를 나타내는 라틴어 접미사 'um'을 합친 이름입니다. 또한 〈옴마니반메훔〉의 첫 글자 〈옴〉의 영어식 표기로, 세상을 깨우는 소리이기도 합니다.</p>
+<p>아움이 하는 건축에 넉넉한 마음과 좋은 마음이 함께하기를, 그래서 그 작업이 모두에게 좋은 영향으로 퍼지기를 바랍니다.</p>
+<div class="values"><span>사람이 우선인 회사</span><span>신뢰를 주는 회사</span><span>날마다 발전하는 회사</span><span>더불어 성장하는 회사</span><span>나눔을 실천하는 회사</span></div>
+</div>
+<div class="r">
+<p style="color:var(--sub);font-size:13px;margin:0 0 4px">대표 건축사</p>
+<h3>최경록</h3>
+<p style="font-size:15px">밀라노에서 건축을 공부했고, 2021년부터 서귀포 안덕에서 아움건축사사무소를 운영하고 있습니다.</p>
 <ul>
-<li>밀라노 공과대학교 건축공학과 졸업 (학사)</li>
-<li>밀라노 공과대학교 건축학과 졸업 (석사)</li>
-<li>녹색건축인증전문가</li>
-<li>한옥전문인력</li>
+<li>밀라노 공과대학교 건축공학과 학사 · 건축학과 석사</li>
+<li>녹색건축인증전문가 · 한옥전문인력</li>
 <li>목조건축전문과정 수료 (WBI, WBO)</li>
 <li>제주특별자치도 제4기 공공건축가</li>
-<li>서귀포건축문화연구회 위원</li>
-<li>제주도건축사회 건축연구위원</li>
+<li>서귀포건축문화연구회 위원 · 제주도건축사회 건축연구위원</li>
 <li>대한건축사협회신문 필진</li>
 </ul>
 </div>
 </div>
-</section>
-
-<section id="works">
-<div class="wrap">
-<div class="sec-head"><h2><span class="dot"></span>사람이 모이는 곳, 사람이 사는 곳</h2><span class="kicker">작업</span></div>
-<ol class="works">
-<li><span class="num">01</span><h3>광명샤인빌 경로당</h3><p>[위치 · 규모 · 연도 · 한 줄 소개]</p><span class="cat">복지 · 공동체</span></li>
-<li><span class="num">02</span><h3>제주시 노인복지회관 시설 개선</h3><p>[위치 · 규모 · 연도 · 한 줄 소개]</p><span class="cat">복지 · 공동체</span></li>
-<li><span class="num">03</span><h3>하원마을회관 재건축</h3><p>[위치 · 규모 · 연도 · 한 줄 소개]</p><span class="cat">복지 · 공동체</span></li>
-<li><span class="num">04</span><h3>상모리 단독주택</h3><p>마당을 품고 배치된 작은 집. 제주의 구옥을 닮은 소박하고 실용적인 집.</p><span class="cat">주거</span></li>
-<li><span class="num">05</span><h3>금등리 주택 Casa del mare</h3><p>애정을 가지고 설계한 금등리 바다 곁의 주택.</p><span class="cat">주거</span></li>
-<li><span class="num">06</span><h3>하예동 근생 및 다가구</h3><p>바닷가 언저리, 사면으로 둘러싼 제주 자연의 경관을 그대로 받아들이도록 설계.</p><span class="cat">근린생활</span></li>
-</ol>
-<p class="note">지난 작업(가구·소품, 밀라노공대 작업)은 <a href="https://blog.naver.com/aumarchitects" style="text-decoration:underline">블로그 아카이브</a>에 모아 두었습니다.</p>
 </div>
 </section>
 
-<section id="activity">
+<section id="contact" style="padding-top:0">
 <div class="wrap">
-<div class="sec-head"><h2><span class="dot"></span>설계 밖에서도 마을과 건축을 공부합니다</h2><span class="kicker">공공 · 연구 활동</span></div>
-<div class="acts">
-<div><span class="y">2026 –</span><h3>제주특별자치도 제4기 공공건축가</h3><p>녹색건축분과. 「제주형 녹색건축 실행모델 구축안」 분과 대표 발표.</p></div>
-<div><span class="y">2026</span><h3>서귀포건축문화연구회 위원</h3><p>서귀포 도시건축 시민백서 자산조사. 삼달2리 복지회관과 안길 조사.</p></div>
-<div><span class="y">2026</span><h3>한옥건축설계교육 튜터</h3><p>대한건축사협회 한옥건축설계교육. 2025년 수강 후 2026년 튜터로 참여.</p></div>
-<div><span class="y">2026</span><h3>한국건축역사학회 추계학술발표대회 발표</h3><p>기획연구세션 「한옥은 과연 유산인가?」 — 건축사에게 한옥설계를 가르친다는 것.</p></div>
-</div>
-</div>
-</section>
-
-<section id="writing">
-<div class="wrap">
-<div class="sec-head"><h2><span class="dot"></span>지역답사수첩</h2><span class="kicker">글 · 대한건축사협회신문 연재</span></div>
-<div class="toc">
-<p class="intro">제주의 땅과 돌, 바람과 지붕, 길을 걸으며 쓴 기록입니다. 각자 자기 고장에서 같은 걸음을 걸어 보시기를 바라며 씁니다.</p>
-<ol>
-<li><span class="num">1회</span><span class="t">송악산, 층의 결</span><span class="lead"></span><span class="s">게재</span></li>
-<li><span class="num">2회</span><span class="t">돌담, 시간과 바람 사이</span><span class="lead"></span><span class="s">게재 예정</span></li>
-<li><span class="num">3회</span><span class="t">바람과 지붕</span><span class="lead"></span><span class="s">준비 중</span></li>
-<li><span class="num">4회</span><span class="t">길</span><span class="lead"></span><span class="s">준비 중</span></li>
-</ol>
-</div>
-</div>
-</section>
-
-<section id="contact" style="border-bottom:0">
-<div class="wrap">
-<div class="sec-head"><h2><span class="dot"></span>아움 사무소</h2><span class="kicker">연락</span></div>
+<div class="head"><h2>설계 상담</h2><p>방문하실 때는 미리 연락 부탁드립니다.</p></div>
 <div class="contact">
-<figure><img src="images/office.jpg" alt="안덕 중산간서로의 아움건축사사무소 건물"><figcaption class="cap">안덕 중산간서로의 아움건축사사무소</figcaption></figure>
+<div class="ph"><img src="images/office.jpg" alt="안덕 중산간서로의 아움건축사사무소 건물"></div>
 <div class="info">
 <div><b>주소</b>제주특별자치도 서귀포시 안덕면 중산간서로 1615, 1층<br>(세계자동차&amp;피아노 박물관 건너편)</div>
 <div><b>전화 · 팩스</b><a href="tel:0648058599">064-805-8599</a> · 064-805-8577</div>
 <div><b>메일</b><a href="mailto:aumarchi@naver.com">aumarchi@naver.com</a></div>
-<div><b>근무 시간</b>월–금 09:00–17:00 · 주말 및 공휴일 휴무<br>방문하실 때는 미리 연락 부탁드립니다.</div>
+<div><b>근무 시간</b>월–금 09:00–17:00 · 주말 및 공휴일 휴무</div>
 <div><b>사업자등록번호</b>664-18-01545</div>
 </div>
 </div>
@@ -241,14 +205,19 @@ footer img{height:30px;width:auto}
 </section>
 </main>
 
-<footer style="border-top:1px solid var(--ink)">
+<footer>
 <div class="wrap">
-<img src="images/aum-logo.png" alt="Aum Architects">
-<span>© 아움건축사사무소 · www.aumarchi.com · <a href="https://blog.naver.com/aumarchitects">네이버 블로그</a></span>
+<img src="images/aum-logo-dark.png" alt="Aum Architects">
+<span>aumarchi@naver.com · 제주 서귀포 안덕 · <a href="https://blog.naver.com/aumarchitects">네이버 블로그</a></span>
 </div>
 </footer>
+
 <script>
-(function(){var h=document.querySelector('header');function f(){h.classList.toggle('solid',window.scrollY>window.innerHeight*0.8)}window.addEventListener('scroll',f,{passive:true});f()})();
+var s=document.querySelectorAll('.slide'),i=0,t;
+function show(n){s[i].classList.remove('on');i=(n+s.length)%s.length;s[i].classList.add('on');document.getElementById('cnt').textContent=String(i+1).padStart(2,'0')+' / '+String(s.length).padStart(2,'0')}
+function go(d){show(i+d);clearInterval(t);t=setInterval(function(){show(i+1)},6000)}
+t=setInterval(function(){show(i+1)},6000);
+var h=document.getElementById('hd');function f(){h.classList.toggle('solid',window.scrollY>60)}window.addEventListener('scroll',f,{passive:true});f();
 </script>
 </body>
 </html>
